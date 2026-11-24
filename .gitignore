@@ -1,0 +1,14 @@
+# data, model weights and outputs are not part of the repository
+data/
+models/
+outputs/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+# editors and OS
+.vscode/
+.idea/
+.DS_Store

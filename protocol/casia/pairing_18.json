@@ -1,0 +1,3306 @@
+{
+ "dataset": "casia",
+ "pairing": 18,
+ "virtual_subjects": {
+  "007_l": {
+   "lfw_identity": "George_HW_Bush",
+   "face": [
+    {
+     "file": "George_HW_Bush/George_HW_Bush_0012.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "George_HW_Bush/George_HW_Bush_0013.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "George_HW_Bush/George_HW_Bush_0011.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "George_HW_Bush/George_HW_Bush_0003.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "George_HW_Bush/George_HW_Bush_0005.jpg",
+     "split": "test"
+    },
+    {
+     "file": "George_HW_Bush/George_HW_Bush_0008.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "007_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "007_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "007_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "007_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "007_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "007_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "007_r": {
+   "lfw_identity": "Colin_Powell",
+   "face": [
+    {
+     "file": "Colin_Powell/Colin_Powell_0082.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Colin_Powell/Colin_Powell_0060.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Colin_Powell/Colin_Powell_0196.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Colin_Powell/Colin_Powell_0106.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Colin_Powell/Colin_Powell_0198.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Colin_Powell/Colin_Powell_0077.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "007_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "007_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "007_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "007_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "007_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "007_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "008_l": {
+   "lfw_identity": "Hillary_Clinton",
+   "face": [
+    {
+     "file": "Hillary_Clinton/Hillary_Clinton_0008.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Hillary_Clinton/Hillary_Clinton_0003.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Hillary_Clinton/Hillary_Clinton_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Hillary_Clinton/Hillary_Clinton_0011.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Hillary_Clinton/Hillary_Clinton_0013.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Hillary_Clinton/Hillary_Clinton_0007.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "008_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "008_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "008_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "008_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "008_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "008_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "008_r": {
+   "lfw_identity": "Silvio_Berlusconi",
+   "face": [
+    {
+     "file": "Silvio_Berlusconi/Silvio_Berlusconi_0011.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Silvio_Berlusconi/Silvio_Berlusconi_0013.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Silvio_Berlusconi/Silvio_Berlusconi_0017.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Silvio_Berlusconi/Silvio_Berlusconi_0025.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Silvio_Berlusconi/Silvio_Berlusconi_0029.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Silvio_Berlusconi/Silvio_Berlusconi_0008.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "008_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "008_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "008_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "008_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "008_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "008_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "017_l": {
+   "lfw_identity": "Al_Gore",
+   "face": [
+    {
+     "file": "Al_Gore/Al_Gore_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Al_Gore/Al_Gore_0007.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Al_Gore/Al_Gore_0001.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Al_Gore/Al_Gore_0006.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Al_Gore/Al_Gore_0008.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Al_Gore/Al_Gore_0003.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "017_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "017_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "017_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "017_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "017_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "017_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "017_r": {
+   "lfw_identity": "William_Donaldson",
+   "face": [
+    {
+     "file": "William_Donaldson/William_Donaldson_0007.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "William_Donaldson/William_Donaldson_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "William_Donaldson/William_Donaldson_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "William_Donaldson/William_Donaldson_0003.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "William_Donaldson/William_Donaldson_0006.jpg",
+     "split": "test"
+    },
+    {
+     "file": "William_Donaldson/William_Donaldson_0004.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "017_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "017_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "017_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "017_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "017_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "017_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "019_l": {
+   "lfw_identity": "Charles_Moose",
+   "face": [
+    {
+     "file": "Charles_Moose/Charles_Moose_0008.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Charles_Moose/Charles_Moose_0011.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Charles_Moose/Charles_Moose_0012.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Charles_Moose/Charles_Moose_0002.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Charles_Moose/Charles_Moose_0013.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Charles_Moose/Charles_Moose_0005.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "019_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "019_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "019_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "019_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "019_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "019_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "019_r": {
+   "lfw_identity": "Bill_Graham",
+   "face": [
+    {
+     "file": "Bill_Graham/Bill_Graham_0006.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Bill_Graham/Bill_Graham_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Bill_Graham/Bill_Graham_0007.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Bill_Graham/Bill_Graham_0001.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Bill_Graham/Bill_Graham_0005.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Bill_Graham/Bill_Graham_0004.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "019_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "019_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "019_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "019_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "019_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "019_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "021_l": {
+   "lfw_identity": "Robert_Redford",
+   "face": [
+    {
+     "file": "Robert_Redford/Robert_Redford_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Robert_Redford/Robert_Redford_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Robert_Redford/Robert_Redford_0006.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Robert_Redford/Robert_Redford_0008.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Robert_Redford/Robert_Redford_0007.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Robert_Redford/Robert_Redford_0004.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "021_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "021_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "021_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "021_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "021_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "021_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "021_r": {
+   "lfw_identity": "John_Howard",
+   "face": [
+    {
+     "file": "John_Howard/John_Howard_0010.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "John_Howard/John_Howard_0017.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "John_Howard/John_Howard_0003.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "John_Howard/John_Howard_0016.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "John_Howard/John_Howard_0005.jpg",
+     "split": "test"
+    },
+    {
+     "file": "John_Howard/John_Howard_0001.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "021_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "021_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "021_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "021_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "021_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "021_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "026_l": {
+   "lfw_identity": "John_Travolta",
+   "face": [
+    {
+     "file": "John_Travolta/John_Travolta_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "John_Travolta/John_Travolta_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "John_Travolta/John_Travolta_0001.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "John_Travolta/John_Travolta_0006.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "John_Travolta/John_Travolta_0003.jpg",
+     "split": "test"
+    },
+    {
+     "file": "John_Travolta/John_Travolta_0004.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "026_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "026_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "026_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "026_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "026_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "026_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "026_r": {
+   "lfw_identity": "Zhu_Rongji",
+   "face": [
+    {
+     "file": "Zhu_Rongji/Zhu_Rongji_0003.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Zhu_Rongji/Zhu_Rongji_0008.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Zhu_Rongji/Zhu_Rongji_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Zhu_Rongji/Zhu_Rongji_0001.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Zhu_Rongji/Zhu_Rongji_0007.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Zhu_Rongji/Zhu_Rongji_0009.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "026_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "026_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "026_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "026_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "026_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "026_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "027_l": {
+   "lfw_identity": "Paul_Burrell",
+   "face": [
+    {
+     "file": "Paul_Burrell/Paul_Burrell_0008.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Paul_Burrell/Paul_Burrell_0009.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Paul_Burrell/Paul_Burrell_0003.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Paul_Burrell/Paul_Burrell_0004.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Paul_Burrell/Paul_Burrell_0010.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Paul_Burrell/Paul_Burrell_0011.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "027_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "027_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "027_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "027_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "027_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "027_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "027_r": {
+   "lfw_identity": "David_Wells",
+   "face": [
+    {
+     "file": "David_Wells/David_Wells_0004.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "David_Wells/David_Wells_0003.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "David_Wells/David_Wells_0007.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "David_Wells/David_Wells_0005.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "David_Wells/David_Wells_0002.jpg",
+     "split": "test"
+    },
+    {
+     "file": "David_Wells/David_Wells_0006.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "027_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "027_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "027_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "027_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "027_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "027_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "028_l": {
+   "lfw_identity": "Andy_Roddick",
+   "face": [
+    {
+     "file": "Andy_Roddick/Andy_Roddick_0014.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Andy_Roddick/Andy_Roddick_0007.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Andy_Roddick/Andy_Roddick_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Andy_Roddick/Andy_Roddick_0003.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Andy_Roddick/Andy_Roddick_0012.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Andy_Roddick/Andy_Roddick_0005.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "028_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "028_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "028_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "028_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "028_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "028_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "028_r": {
+   "lfw_identity": "Vincent_Brooks",
+   "face": [
+    {
+     "file": "Vincent_Brooks/Vincent_Brooks_0006.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Vincent_Brooks/Vincent_Brooks_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Vincent_Brooks/Vincent_Brooks_0004.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Vincent_Brooks/Vincent_Brooks_0007.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Vincent_Brooks/Vincent_Brooks_0003.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Vincent_Brooks/Vincent_Brooks_0002.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "028_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "028_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "028_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "028_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "028_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "028_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "029_l": {
+   "lfw_identity": "Tommy_Thompson",
+   "face": [
+    {
+     "file": "Tommy_Thompson/Tommy_Thompson_0010.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Tommy_Thompson/Tommy_Thompson_0009.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Tommy_Thompson/Tommy_Thompson_0004.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Tommy_Thompson/Tommy_Thompson_0005.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Tommy_Thompson/Tommy_Thompson_0006.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Tommy_Thompson/Tommy_Thompson_0002.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "029_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "029_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "029_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "029_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "029_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "029_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "029_r": {
+   "lfw_identity": "Paradorn_Srichaphan",
+   "face": [
+    {
+     "file": "Paradorn_Srichaphan/Paradorn_Srichaphan_0010.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Paradorn_Srichaphan/Paradorn_Srichaphan_0008.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Paradorn_Srichaphan/Paradorn_Srichaphan_0004.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Paradorn_Srichaphan/Paradorn_Srichaphan_0009.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Paradorn_Srichaphan/Paradorn_Srichaphan_0002.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Paradorn_Srichaphan/Paradorn_Srichaphan_0007.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "029_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "029_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "029_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "029_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "029_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "029_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "037_l": {
+   "lfw_identity": "Vladimir_Putin",
+   "face": [
+    {
+     "file": "Vladimir_Putin/Vladimir_Putin_0041.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Vladimir_Putin/Vladimir_Putin_0038.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Vladimir_Putin/Vladimir_Putin_0033.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Vladimir_Putin/Vladimir_Putin_0030.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Vladimir_Putin/Vladimir_Putin_0001.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Vladimir_Putin/Vladimir_Putin_0046.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "037_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "037_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "037_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "037_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "037_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "037_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "037_r": {
+   "lfw_identity": "Marco_Antonio_Barrera",
+   "face": [
+    {
+     "file": "Marco_Antonio_Barrera/Marco_Antonio_Barrera_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Marco_Antonio_Barrera/Marco_Antonio_Barrera_0003.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Marco_Antonio_Barrera/Marco_Antonio_Barrera_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Marco_Antonio_Barrera/Marco_Antonio_Barrera_0001.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Marco_Antonio_Barrera/Marco_Antonio_Barrera_0006.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Marco_Antonio_Barrera/Marco_Antonio_Barrera_0004.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "037_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "037_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "037_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "037_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "037_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "037_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "039_l": {
+   "lfw_identity": "Mariah_Carey",
+   "face": [
+    {
+     "file": "Mariah_Carey/Mariah_Carey_0007.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Mariah_Carey/Mariah_Carey_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Mariah_Carey/Mariah_Carey_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Mariah_Carey/Mariah_Carey_0001.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Mariah_Carey/Mariah_Carey_0004.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Mariah_Carey/Mariah_Carey_0003.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "039_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "039_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "039_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "039_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "039_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "039_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "039_r": {
+   "lfw_identity": "Rudolph_Giuliani",
+   "face": [
+    {
+     "file": "Rudolph_Giuliani/Rudolph_Giuliani_0008.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Rudolph_Giuliani/Rudolph_Giuliani_0020.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Rudolph_Giuliani/Rudolph_Giuliani_0006.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Rudolph_Giuliani/Rudolph_Giuliani_0004.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Rudolph_Giuliani/Rudolph_Giuliani_0007.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Rudolph_Giuliani/Rudolph_Giuliani_0003.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "039_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "039_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "039_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "039_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "039_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "039_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "041_l": {
+   "lfw_identity": "Ariel_Sharon",
+   "face": [
+    {
+     "file": "Ariel_Sharon/Ariel_Sharon_0065.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Ariel_Sharon/Ariel_Sharon_0025.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Ariel_Sharon/Ariel_Sharon_0032.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Ariel_Sharon/Ariel_Sharon_0064.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Ariel_Sharon/Ariel_Sharon_0076.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Ariel_Sharon/Ariel_Sharon_0003.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "041_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "041_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "041_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "041_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "041_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "041_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "041_r": {
+   "lfw_identity": "Paul_McCartney",
+   "face": [
+    {
+     "file": "Paul_McCartney/Paul_McCartney_0007.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Paul_McCartney/Paul_McCartney_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Paul_McCartney/Paul_McCartney_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Paul_McCartney/Paul_McCartney_0001.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Paul_McCartney/Paul_McCartney_0004.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Paul_McCartney/Paul_McCartney_0006.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "041_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "041_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "041_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "041_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "041_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "041_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "044_l": {
+   "lfw_identity": "Britney_Spears",
+   "face": [
+    {
+     "file": "Britney_Spears/Britney_Spears_0003.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Britney_Spears/Britney_Spears_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Britney_Spears/Britney_Spears_0010.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Britney_Spears/Britney_Spears_0001.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Britney_Spears/Britney_Spears_0009.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Britney_Spears/Britney_Spears_0013.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "044_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "044_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "044_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "044_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "044_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "044_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "044_r": {
+   "lfw_identity": "Cameron_Diaz",
+   "face": [
+    {
+     "file": "Cameron_Diaz/Cameron_Diaz_0003.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Cameron_Diaz/Cameron_Diaz_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Cameron_Diaz/Cameron_Diaz_0006.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Cameron_Diaz/Cameron_Diaz_0004.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Cameron_Diaz/Cameron_Diaz_0001.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Cameron_Diaz/Cameron_Diaz_0005.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "044_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "044_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "044_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "044_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "044_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "044_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "047_l": {
+   "lfw_identity": "Salma_Hayek",
+   "face": [
+    {
+     "file": "Salma_Hayek/Salma_Hayek_0007.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Salma_Hayek/Salma_Hayek_0010.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Salma_Hayek/Salma_Hayek_0012.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Salma_Hayek/Salma_Hayek_0009.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Salma_Hayek/Salma_Hayek_0013.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Salma_Hayek/Salma_Hayek_0011.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "047_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "047_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "047_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "047_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "047_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "047_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "047_r": {
+   "lfw_identity": "Richard_Myers",
+   "face": [
+    {
+     "file": "Richard_Myers/Richard_Myers_0009.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Richard_Myers/Richard_Myers_0006.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Richard_Myers/Richard_Myers_0018.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Richard_Myers/Richard_Myers_0005.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Richard_Myers/Richard_Myers_0002.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Richard_Myers/Richard_Myers_0013.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "047_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "047_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "047_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "047_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "047_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "047_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "050_l": {
+   "lfw_identity": "Arnold_Schwarzenegger",
+   "face": [
+    {
+     "file": "Arnold_Schwarzenegger/Arnold_Schwarzenegger_0034.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Arnold_Schwarzenegger/Arnold_Schwarzenegger_0036.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Arnold_Schwarzenegger/Arnold_Schwarzenegger_0038.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Arnold_Schwarzenegger/Arnold_Schwarzenegger_0029.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Arnold_Schwarzenegger/Arnold_Schwarzenegger_0001.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Arnold_Schwarzenegger/Arnold_Schwarzenegger_0024.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "050_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "050_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "050_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "050_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "050_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "050_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "050_r": {
+   "lfw_identity": "Kim_Dae-jung",
+   "face": [
+    {
+     "file": "Kim_Dae-jung/Kim_Dae-jung_0001.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Kim_Dae-jung/Kim_Dae-jung_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Kim_Dae-jung/Kim_Dae-jung_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Kim_Dae-jung/Kim_Dae-jung_0007.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Kim_Dae-jung/Kim_Dae-jung_0004.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Kim_Dae-jung/Kim_Dae-jung_0006.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "050_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "050_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "050_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "050_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "050_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "050_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "052_l": {
+   "lfw_identity": "Christine_Todd_Whitman",
+   "face": [
+    {
+     "file": "Christine_Todd_Whitman/Christine_Todd_Whitman_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Christine_Todd_Whitman/Christine_Todd_Whitman_0001.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Christine_Todd_Whitman/Christine_Todd_Whitman_0003.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Christine_Todd_Whitman/Christine_Todd_Whitman_0005.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Christine_Todd_Whitman/Christine_Todd_Whitman_0004.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Christine_Todd_Whitman/Christine_Todd_Whitman_0006.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "052_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "052_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "052_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "052_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "052_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "052_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "052_r": {
+   "lfw_identity": "Ron_Dittemore",
+   "face": [
+    {
+     "file": "Ron_Dittemore/Ron_Dittemore_0008.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Ron_Dittemore/Ron_Dittemore_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Ron_Dittemore/Ron_Dittemore_0003.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Ron_Dittemore/Ron_Dittemore_0005.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Ron_Dittemore/Ron_Dittemore_0007.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Ron_Dittemore/Ron_Dittemore_0006.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "052_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "052_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "052_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "052_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "052_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "052_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "054_l": {
+   "lfw_identity": "Costas_Simitis",
+   "face": [
+    {
+     "file": "Costas_Simitis/Costas_Simitis_0003.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Costas_Simitis/Costas_Simitis_0006.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Costas_Simitis/Costas_Simitis_0001.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Costas_Simitis/Costas_Simitis_0002.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Costas_Simitis/Costas_Simitis_0004.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Costas_Simitis/Costas_Simitis_0005.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "054_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "054_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "054_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "054_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "054_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "054_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "054_r": {
+   "lfw_identity": "Walter_Mondale",
+   "face": [
+    {
+     "file": "Walter_Mondale/Walter_Mondale_0008.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Walter_Mondale/Walter_Mondale_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Walter_Mondale/Walter_Mondale_0010.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Walter_Mondale/Walter_Mondale_0003.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Walter_Mondale/Walter_Mondale_0009.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Walter_Mondale/Walter_Mondale_0006.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "054_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "054_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "054_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "054_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "054_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "054_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "056_l": {
+   "lfw_identity": "Leonardo_DiCaprio",
+   "face": [
+    {
+     "file": "Leonardo_DiCaprio/Leonardo_DiCaprio_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Leonardo_DiCaprio/Leonardo_DiCaprio_0004.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Leonardo_DiCaprio/Leonardo_DiCaprio_0006.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Leonardo_DiCaprio/Leonardo_DiCaprio_0001.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Leonardo_DiCaprio/Leonardo_DiCaprio_0009.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Leonardo_DiCaprio/Leonardo_DiCaprio_0003.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "056_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "056_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "056_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "056_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "056_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "056_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "056_r": {
+   "lfw_identity": "Ray_Romano",
+   "face": [
+    {
+     "file": "Ray_Romano/Ray_Romano_0006.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Ray_Romano/Ray_Romano_0004.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Ray_Romano/Ray_Romano_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Ray_Romano/Ray_Romano_0007.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Ray_Romano/Ray_Romano_0009.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Ray_Romano/Ray_Romano_0003.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "056_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "056_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "056_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "056_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "056_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "056_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "059_l": {
+   "lfw_identity": "Condoleezza_Rice",
+   "face": [
+    {
+     "file": "Condoleezza_Rice/Condoleezza_Rice_0010.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Condoleezza_Rice/Condoleezza_Rice_0011.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Condoleezza_Rice/Condoleezza_Rice_0001.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Condoleezza_Rice/Condoleezza_Rice_0006.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Condoleezza_Rice/Condoleezza_Rice_0004.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Condoleezza_Rice/Condoleezza_Rice_0007.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "059_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "059_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "059_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "059_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "059_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "059_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "059_r": {
+   "lfw_identity": "Mahathir_Mohamad",
+   "face": [
+    {
+     "file": "Mahathir_Mohamad/Mahathir_Mohamad_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Mahathir_Mohamad/Mahathir_Mohamad_0006.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Mahathir_Mohamad/Mahathir_Mohamad_0004.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Mahathir_Mohamad/Mahathir_Mohamad_0008.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Mahathir_Mohamad/Mahathir_Mohamad_0001.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Mahathir_Mohamad/Mahathir_Mohamad_0007.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "059_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "059_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "059_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "059_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "059_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "059_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "064_l": {
+   "lfw_identity": "Joe_Lieberman",
+   "face": [
+    {
+     "file": "Joe_Lieberman/Joe_Lieberman_0011.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Joe_Lieberman/Joe_Lieberman_0008.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Joe_Lieberman/Joe_Lieberman_0004.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Joe_Lieberman/Joe_Lieberman_0005.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Joe_Lieberman/Joe_Lieberman_0012.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Joe_Lieberman/Joe_Lieberman_0009.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "064_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "064_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "064_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "064_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "064_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "064_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "064_r": {
+   "lfw_identity": "Yoko_Ono",
+   "face": [
+    {
+     "file": "Yoko_Ono/Yoko_Ono_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Yoko_Ono/Yoko_Ono_0006.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Yoko_Ono/Yoko_Ono_0004.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Yoko_Ono/Yoko_Ono_0001.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Yoko_Ono/Yoko_Ono_0003.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Yoko_Ono/Yoko_Ono_0002.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "064_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "064_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "064_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "064_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "064_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "064_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "067_l": {
+   "lfw_identity": "Steven_Spielberg",
+   "face": [
+    {
+     "file": "Steven_Spielberg/Steven_Spielberg_0001.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Steven_Spielberg/Steven_Spielberg_0004.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Steven_Spielberg/Steven_Spielberg_0006.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Steven_Spielberg/Steven_Spielberg_0005.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Steven_Spielberg/Steven_Spielberg_0007.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Steven_Spielberg/Steven_Spielberg_0002.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "067_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "067_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "067_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "067_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "067_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "067_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "067_r": {
+   "lfw_identity": "Amelia_Vega",
+   "face": [
+    {
+     "file": "Amelia_Vega/Amelia_Vega_0006.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Amelia_Vega/Amelia_Vega_0001.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Amelia_Vega/Amelia_Vega_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Amelia_Vega/Amelia_Vega_0007.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Amelia_Vega/Amelia_Vega_0003.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Amelia_Vega/Amelia_Vega_0005.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "067_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "067_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "067_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "067_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "067_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "067_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "068_l": {
+   "lfw_identity": "Richard_Armitage",
+   "face": [
+    {
+     "file": "Richard_Armitage/Richard_Armitage_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Richard_Armitage/Richard_Armitage_0003.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Richard_Armitage/Richard_Armitage_0009.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Richard_Armitage/Richard_Armitage_0007.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Richard_Armitage/Richard_Armitage_0002.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Richard_Armitage/Richard_Armitage_0006.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "068_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "068_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "068_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "068_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "068_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "068_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "068_r": {
+   "lfw_identity": "Junichiro_Koizumi",
+   "face": [
+    {
+     "file": "Junichiro_Koizumi/Junichiro_Koizumi_0028.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Junichiro_Koizumi/Junichiro_Koizumi_0035.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Junichiro_Koizumi/Junichiro_Koizumi_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Junichiro_Koizumi/Junichiro_Koizumi_0019.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Junichiro_Koizumi/Junichiro_Koizumi_0024.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Junichiro_Koizumi/Junichiro_Koizumi_0006.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "068_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "068_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "068_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "068_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "068_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "068_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "072_l": {
+   "lfw_identity": "Sergio_Vieira_De_Mello",
+   "face": [
+    {
+     "file": "Sergio_Vieira_De_Mello/Sergio_Vieira_De_Mello_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Sergio_Vieira_De_Mello/Sergio_Vieira_De_Mello_0003.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Sergio_Vieira_De_Mello/Sergio_Vieira_De_Mello_0004.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Sergio_Vieira_De_Mello/Sergio_Vieira_De_Mello_0007.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Sergio_Vieira_De_Mello/Sergio_Vieira_De_Mello_0005.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Sergio_Vieira_De_Mello/Sergio_Vieira_De_Mello_0008.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "072_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "072_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "072_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "072_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "072_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "072_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "072_r": {
+   "lfw_identity": "Pierce_Brosnan",
+   "face": [
+    {
+     "file": "Pierce_Brosnan/Pierce_Brosnan_0001.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Pierce_Brosnan/Pierce_Brosnan_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Pierce_Brosnan/Pierce_Brosnan_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Pierce_Brosnan/Pierce_Brosnan_0008.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Pierce_Brosnan/Pierce_Brosnan_0014.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Pierce_Brosnan/Pierce_Brosnan_0012.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "072_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "072_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "072_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "072_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "072_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "072_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "073_l": {
+   "lfw_identity": "Roh_Moo-hyun",
+   "face": [
+    {
+     "file": "Roh_Moo-hyun/Roh_Moo-hyun_0032.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Roh_Moo-hyun/Roh_Moo-hyun_0031.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Roh_Moo-hyun/Roh_Moo-hyun_0017.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Roh_Moo-hyun/Roh_Moo-hyun_0003.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Roh_Moo-hyun/Roh_Moo-hyun_0018.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Roh_Moo-hyun/Roh_Moo-hyun_0026.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "073_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "073_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "073_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "073_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "073_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "073_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "073_r": {
+   "lfw_identity": "Renee_Zellweger",
+   "face": [
+    {
+     "file": "Renee_Zellweger/Renee_Zellweger_0008.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Renee_Zellweger/Renee_Zellweger_0003.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Renee_Zellweger/Renee_Zellweger_0006.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Renee_Zellweger/Renee_Zellweger_0004.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Renee_Zellweger/Renee_Zellweger_0005.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Renee_Zellweger/Renee_Zellweger_0002.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "073_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "073_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "073_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "073_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "073_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "073_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "076_l": {
+   "lfw_identity": "Mohamed_ElBaradei",
+   "face": [
+    {
+     "file": "Mohamed_ElBaradei/Mohamed_ElBaradei_0007.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Mohamed_ElBaradei/Mohamed_ElBaradei_0001.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Mohamed_ElBaradei/Mohamed_ElBaradei_0004.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Mohamed_ElBaradei/Mohamed_ElBaradei_0003.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Mohamed_ElBaradei/Mohamed_ElBaradei_0006.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Mohamed_ElBaradei/Mohamed_ElBaradei_0008.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "076_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "076_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "076_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "076_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "076_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "076_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "076_r": {
+   "lfw_identity": "Jose_Manuel_Durao_Barroso",
+   "face": [
+    {
+     "file": "Jose_Manuel_Durao_Barroso/Jose_Manuel_Durao_Barroso_0006.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Jose_Manuel_Durao_Barroso/Jose_Manuel_Durao_Barroso_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Jose_Manuel_Durao_Barroso/Jose_Manuel_Durao_Barroso_0001.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Jose_Manuel_Durao_Barroso/Jose_Manuel_Durao_Barroso_0003.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Jose_Manuel_Durao_Barroso/Jose_Manuel_Durao_Barroso_0002.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Jose_Manuel_Durao_Barroso/Jose_Manuel_Durao_Barroso_0004.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "076_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "076_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "076_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "076_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "076_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "076_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "081_l": {
+   "lfw_identity": "Michael_Douglas",
+   "face": [
+    {
+     "file": "Michael_Douglas/Michael_Douglas_0001.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Michael_Douglas/Michael_Douglas_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Michael_Douglas/Michael_Douglas_0004.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Michael_Douglas/Michael_Douglas_0006.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Michael_Douglas/Michael_Douglas_0002.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Michael_Douglas/Michael_Douglas_0003.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "081_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "081_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "081_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "081_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "081_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "081_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "081_r": {
+   "lfw_identity": "Mark_Philippoussis",
+   "face": [
+    {
+     "file": "Mark_Philippoussis/Mark_Philippoussis_0011.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Mark_Philippoussis/Mark_Philippoussis_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Mark_Philippoussis/Mark_Philippoussis_0001.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Mark_Philippoussis/Mark_Philippoussis_0003.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Mark_Philippoussis/Mark_Philippoussis_0002.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Mark_Philippoussis/Mark_Philippoussis_0004.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "081_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "081_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "081_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "081_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "081_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "081_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "084_l": {
+   "lfw_identity": "Lleyton_Hewitt",
+   "face": [
+    {
+     "file": "Lleyton_Hewitt/Lleyton_Hewitt_0025.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Lleyton_Hewitt/Lleyton_Hewitt_0009.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Lleyton_Hewitt/Lleyton_Hewitt_0021.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Lleyton_Hewitt/Lleyton_Hewitt_0006.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Lleyton_Hewitt/Lleyton_Hewitt_0002.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Lleyton_Hewitt/Lleyton_Hewitt_0037.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "084_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "084_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "084_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "084_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "084_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "084_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "084_r": {
+   "lfw_identity": "Shimon_Peres",
+   "face": [
+    {
+     "file": "Shimon_Peres/Shimon_Peres_0003.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Shimon_Peres/Shimon_Peres_0004.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Shimon_Peres/Shimon_Peres_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Shimon_Peres/Shimon_Peres_0007.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Shimon_Peres/Shimon_Peres_0006.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Shimon_Peres/Shimon_Peres_0002.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "084_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "084_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "084_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "084_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "084_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "084_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "085_l": {
+   "lfw_identity": "Li_Peng",
+   "face": [
+    {
+     "file": "Li_Peng/Li_Peng_0006.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Li_Peng/Li_Peng_0001.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Li_Peng/Li_Peng_0008.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Li_Peng/Li_Peng_0003.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Li_Peng/Li_Peng_0004.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Li_Peng/Li_Peng_0002.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "085_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "085_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "085_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "085_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "085_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "085_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "085_r": {
+   "lfw_identity": "Dick_Cheney",
+   "face": [
+    {
+     "file": "Dick_Cheney/Dick_Cheney_0001.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Dick_Cheney/Dick_Cheney_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Dick_Cheney/Dick_Cheney_0007.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Dick_Cheney/Dick_Cheney_0006.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Dick_Cheney/Dick_Cheney_0010.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Dick_Cheney/Dick_Cheney_0014.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "085_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "085_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "085_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "085_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "085_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "085_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "095_l": {
+   "lfw_identity": "Igor_Ivanov",
+   "face": [
+    {
+     "file": "Igor_Ivanov/Igor_Ivanov_0007.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Igor_Ivanov/Igor_Ivanov_0002.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Igor_Ivanov/Igor_Ivanov_0003.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Igor_Ivanov/Igor_Ivanov_0012.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Igor_Ivanov/Igor_Ivanov_0006.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Igor_Ivanov/Igor_Ivanov_0013.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "095_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "095_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "095_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "095_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "095_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "095_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "095_r": {
+   "lfw_identity": "Jack_Straw",
+   "face": [
+    {
+     "file": "Jack_Straw/Jack_Straw_0010.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Jack_Straw/Jack_Straw_0012.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Jack_Straw/Jack_Straw_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Jack_Straw/Jack_Straw_0015.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Jack_Straw/Jack_Straw_0028.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Jack_Straw/Jack_Straw_0021.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "095_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "095_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "095_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "095_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "095_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "095_r_06",
+     "split": "test"
+    }
+   ]
+  },
+  "099_l": {
+   "lfw_identity": "John_Kerry",
+   "face": [
+    {
+     "file": "John_Kerry/John_Kerry_0007.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "John_Kerry/John_Kerry_0004.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "John_Kerry/John_Kerry_0005.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "John_Kerry/John_Kerry_0011.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "John_Kerry/John_Kerry_0001.jpg",
+     "split": "test"
+    },
+    {
+     "file": "John_Kerry/John_Kerry_0009.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "099_l_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "099_l_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "099_l_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "099_l_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "099_l_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "099_l_06",
+     "split": "test"
+    }
+   ]
+  },
+  "099_r": {
+   "lfw_identity": "Sylvester_Stallone",
+   "face": [
+    {
+     "file": "Sylvester_Stallone/Sylvester_Stallone_0008.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Sylvester_Stallone/Sylvester_Stallone_0006.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Sylvester_Stallone/Sylvester_Stallone_0003.jpg",
+     "split": "enrollment"
+    },
+    {
+     "file": "Sylvester_Stallone/Sylvester_Stallone_0009.jpg",
+     "split": "validation"
+    },
+    {
+     "file": "Sylvester_Stallone/Sylvester_Stallone_0002.jpg",
+     "split": "test"
+    },
+    {
+     "file": "Sylvester_Stallone/Sylvester_Stallone_0007.jpg",
+     "split": "test"
+    }
+   ],
+   "palm_vein": [
+    {
+     "sample_id": "099_r_01",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "099_r_02",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "099_r_03",
+     "split": "enrollment"
+    },
+    {
+     "sample_id": "099_r_04",
+     "split": "validation"
+    },
+    {
+     "sample_id": "099_r_05",
+     "split": "test"
+    },
+    {
+     "sample_id": "099_r_06",
+     "split": "test"
+    }
+   ]
+  }
+ }
+}
