@@ -2,8 +2,8 @@
 
 Code for the paper
 
-> A. Almaktari, M. Bokash and V. T. Humbe, *Conditions for effective quality-aware fusion of face and palm-vein
-> biometrics under acquisition asymmetry*.
+> A. Almaktari, M. Bokash, A. M. Al-Hejri, W. Ghaban and V. T. Humbe, *Conditions for effective quality-aware fusion of face and
+> palm-vein biometrics under acquisition asymmetry*.
 
 The repository reproduces every table and figure of the paper from the public datasets: the chimeric
 face/palm-vein protocol, the palm-vein and face matchers, the face- and palm-vein-quality measures and their validity,
@@ -44,7 +44,7 @@ tests/                unit tests of the metrics and protocol invariants
 Python ≥ 3.10.
 
 ```bash
-git clone https://github.com/<account>/FPAB.git
+git clone https://github.com/bokash3/FPAB.git
 cd FPAB
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
@@ -60,7 +60,7 @@ The datasets are not redistributed; obtain them from their providers under their
 
 | Data | Source |
 |---|---|
-| LFW | http://vis-www.cs.umass.edu/lfw/ |
+| LFW | original images (`lfw.tgz`): https://ndownloader.figshare.com/files/5976018 (mirror; the original site http://vis-www.cs.umass.edu/lfw/ is currently unreachable) |
 | XQLFW (aligned 112×112) | https://martlgap.github.io/xqlfw/ |
 | CASIA-MS palmprint (850 nm images) | http://biometrics.idealtest.org/ |
 | VERA PalmVein | https://www.idiap.ch/dataset/vera-palmvein |

@@ -7,7 +7,7 @@ LFW file names and ROI coordinates.
 
 | Dataset | Where to obtain it | Terms |
 |---|---|---|
-| **LFW** — Labeled Faces in the Wild (Huang et al., 2007) | http://vis-www.cs.umass.edu/lfw/ (all images, original 250×250) | research use |
+| **LFW** — Labeled Faces in the Wild (Huang et al., 2007) | `lfw.tgz` (all images, original 250×250): https://ndownloader.figshare.com/files/5976018 (mirror of the original release; http://vis-www.cs.umass.edu/lfw/ is currently unreachable) | research use |
 | **XQLFW** — Cross-Quality LFW (Knoche et al., 2021) | https://martlgap.github.io/xqlfw/ → Download → *Aligned Database* (`xqlfw_aligned_112.zip`) | see the providers' page |
 | **CASIA-MS** — CASIA Multi-Spectral Palmprint Database V1.0 | http://biometrics.idealtest.org/dbDetailForUser.do?id=6 (registration required) | licence agreement of CASIA |
 | **VERA PalmVein** (Tome and Marcel, 2015) | https://www.idiap.ch/dataset/vera-palmvein (Zenodo record 4575454, doi:10.34777/rzp7-1321; access on request) | EULA, non-commercial research |
