@@ -9,10 +9,10 @@ authors:
     given-names: Amani
   - family-names: Bokash
     given-names: Mohammed
-  - family-names: Al-Hejri
-    given-names: Aymen M.
   - family-names: Ghaban
     given-names: Wad
+  - family-names: Al-Hejri
+    given-names: Aymen M.
   - family-names: Humbe
     given-names: Vikas T.
 preferred-citation:
@@ -23,10 +23,10 @@ preferred-citation:
       given-names: Amani
     - family-names: Bokash
       given-names: Mohammed
-    - family-names: Al-Hejri
-      given-names: Aymen M.
     - family-names: Ghaban
       given-names: Wad
+    - family-names: Al-Hejri
+      given-names: Aymen M.
     - family-names: Humbe
       given-names: Vikas T.
   year: 2026

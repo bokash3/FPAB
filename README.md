@@ -2,7 +2,7 @@
 
 Code for the paper
 
-> A. Almaktari, M. Bokash, A. M. Al-Hejri, W. Ghaban and V. T. Humbe, *Conditions for effective quality-aware fusion of face and
+> A. Almaktari, M. Bokash, W. Ghaban, A. M. Al-Hejri and V. T. Humbe, *Conditions for effective quality-aware fusion of face and
 > palm-vein biometrics under acquisition asymmetry*.
 
 The repository reproduces every table and figure of the paper from the public datasets: the chimeric
